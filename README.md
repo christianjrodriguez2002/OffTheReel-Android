@@ -4,7 +4,7 @@ Save videos, playlists and whole channels from YouTube to your phone so you alwa
 
 Made by Roki Rodriguez.
 
-If you're looking for the PC version, I am currently working on it.
+Looking for the PC version? See [OffTheReel for Windows](../../../OffTheReel-Windows).
 
 ## Download
 
